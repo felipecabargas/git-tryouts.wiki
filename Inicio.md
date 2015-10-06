@@ -1,4 +1,8 @@
-## Bienvenido a la Wiki!
+## Git Tutorial & Tryouts Wiki Page
+
+### Acerca de
+
+Este repositorio nace para la ayuda en el aprendizaje del sistema de control de revisiones GIT.
 
 ### Índice
 
